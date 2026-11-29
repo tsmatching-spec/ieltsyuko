@@ -3,7 +3,10 @@ generated: 2026-11-29
 theme: Speaking Part 1 実際の添削（Work）
 format: 1問ずつ解説する添削動画台本
 source: 学習者のSpeaking回答（文字起こし・3問）
-check_points: 意識ポイントの指定なし（IELTS の4つの評価基準で確認）
+check_points:
+  - ② 現在完了形を最低1回入れる
+  - ③ 「I」で始める文ばかりにせず、話の流れに合わせてつなぎ語を入れる
+  - （あわせて IELTS の4つの評価基準でも確認）
 ---
 
 # 【Speaking Part 1 実際の添削】仕事 ── 良い語彙を使えているからこそ、文の形を整えよう
@@ -11,7 +14,7 @@ check_points: 意識ポイントの指定なし（IELTS の4つの評価基準�
 ## この台本の使い方
 
 - 1問ずつ回答を映しながら解説します。
-- 今回は意識ポイントの指定がないため、IELTS Speaking の **4つの評価基準** で確認します。
+- 今回の意識ポイントは **②現在完了形を最低1回入れる** と **③「I」で始める文ばかりにせず、つなぎ語を入れる** の2つです。各 STOP では IELTS の **4つの評価基準** で確認し、意識ポイント②③は、総評の前の **【意識ポイント別FB】** でまとめて振り返ります。
 - 最後に **修正後の回答（モデルアンサー）** を出します。
 
 ### 4つの評価基準
@@ -51,6 +54,16 @@ Q3. How often do you work?
 - `lose track of time`（時間を忘れる）
 
 と、ネイティブらしい表現が自然に出てきています。現在完了形・現在完了進行形も使えています。
+
+今回、この方が意識したのは、この2つです。
+
+（テロップ：意識したポイント）
+```
+② 現在完了形を、最低1回入れる
+③ 「I」で始める文ばかりにしない → 話の流れに合わせて、つなぎ語を入れる
+```
+
+②の現在完了形は、**Q1 と Q2 でしっかり達成**できています。③は、`What I like most ~` や `Although ~` など**工夫が見える一方で、まだ「I」で始まる文が多い**ので、そこもあとで一緒に見ていきましょう。
 
 その一方で、**文の形が崩れて、意味が通じにくくなっている箇所**がいくつかあります。せっかくの良い語彙が生きるように、今日は **文の形を整える** ことを中心に見ていきましょう。
 
@@ -227,6 +240,53 @@ Q3. How often do you work?
 
 ---
 
+## 【意識ポイント別FB】② 現在完了形 ／ ③ つなぎ語
+
+### ② 現在完了形を最低1回入れる：✅ 達成（Q1・Q2）
+
+| 問題 | 元の表現 | 判定 | ポイント |
+|---|---|---|---|
+| Q1 | `I have worked for about 15 years.` | ✅ | `for about 15 years`（期間）＋ 現在完了形で、「15年間、今も働いている」**継続**が正しく伝わっている |
+| Q2 | `I have lived there for about 30 years.` | ✅ | 同じく `for ~` ＋ 現在完了形の**継続**。お手本どおり |
+| Q3 | `I've been working since I started working there.` | ❌ | 現在完了進行形を使おうとしたのは◎。ただ「働き始めてからずっと働いている」と**同じことの繰り返し**になって、意味が回っている |
+
+- Q1・Q2 は、**`for ~`（〜の間）とセット**で使えていて、現在完了形の一番基本の形がしっかり身についています。
+- Q3 は、「**働いていること**」をもう一度言うのではなく、**別の内容**で現在完了形を使いましょう。
+  > I've **never minded** being busy.
+  > （忙しいのは、昔からまったく苦にならないんです。）
+  - `I've never ~`（今まで一度も〜したことがない）は、**経験**を表す現在完了形です。「忙しいけど楽しい」という話に、自然につながります。
+- **細かい点**：Q1 の `I have worked for about 15 years.` は、**どこで**働いているかが入っていないので、`I've been there for about 15 years.`（その部署・その職場に15年）と言うと、前の文とつながります。
+
+### ③ 「I」で始める文ばかりにしない：⚠️ 工夫は見えるが、まだ「I」が多い
+
+**文の始まり方を数えてみると…**
+| 問題 | 文の始まり | 「I」で始まる文 |
+|---|---|---|
+| Q1 | `I have worked` / `I'm in` / `I took time` / `It's sometimes` | **3 / 4** |
+| Q2 | `What I like most` / `I have lived` / `I know` / `I can feel` | **3 / 4** |
+| Q3 | `I work` / `I've been working` / `Although I feel busy` / `Sometimes I lost` | **2 / 4** |
+
+→ **11文中8文が「I」で始まっています。**
+
+**できていたところ**
+- Q2 の **`What I like most about my job is that ~`** は、質問の形を使って、**「I」以外で始める**お手本のような出だしです。
+- Q3 の **`Although ~`**（〜だけど）、**`Sometimes ~`** と、つなぎ語・副詞で文を始めようとしています（`Although ~, but` の形だけ直しましょう）。
+- Q1 の `when it came to ~`、Q2 の `because ~` と、**文の中**ではつなぎ語が使えています。
+
+**つなぎ語を入れるなら、ここ！**
+| 問題 | 元の文 | つなぎ語を入れると | 話の流れ |
+|---|---|---|---|
+| Q1 | `I took time to learn the ropes ~` | **`When I first started,`** it took me a while to learn the ropes ~ | 「今の仕事」→「**最初のころ**」と時間が戻る |
+| Q1 | `It's sometimes difficult tasks, but I want to improve my skills.` | It can be quite tricky. **That said,** I'm keen to keep improving. | 「大変」→「**それでも**」と気持ちが前向きに切り替わる |
+| Q2 | `I have lived there for about 30 years. I know the area well because I grew up there.` | **Having grown up there,** I know the area really well. | 「育った」→「だから詳しい」を1文に |
+| Q2 | `I can feel rewarding jobs because ~` | **That's why** it's so rewarding: ~ | 「地域をよく知っている」→「**だからこそ**やりがいがある」 |
+| Q3 | `Sometimes I lost track of my time.` | **In fact,** I sometimes lose track of time. | 「仕事が楽しい」→「**実際に**時間を忘れるほど」 |
+
+- つなぎ語は、**文と文の関係**（時間が戻る・それでも・だから・実際に）を聞き手に伝える**道しるべ**です。**「次の文は、前の文とどういう関係？」**と考えてから話し始めると、自然に入ります。
+- `Having grown up there,`（そこで育ったので）は、**分詞構文**という形です。「I」で始めずに、理由をコンパクトに言えるので、Grammatical Range のアピールにもなります。
+
+---
+
 ## 【総評】IELTS の4つの評価基準
 
 | 評価基準 | 結果 | コメント |
@@ -263,13 +323,13 @@ Q3. How often do you work?
 （テロップ：<u>下線</u>＝現在完了形、**太字＝つなぎ語**、【 】＝語彙アピール・良い語彙）
 
 **Q1. What do you do?**
-> I work for my local authority, in the disaster management department, **which** helps the area prepare for disasters and 【minimise the damage】 they cause. <u>I've been</u> there for about 15 years. It took me a while to 【learn the ropes】, **especially** 【when it came to】 coordinating schedules with other departments. It can be quite tricky, **but** I'm keen to keep improving.
+> I work for my local authority, in the disaster management department, **which** helps the area prepare for disasters and 【minimise the damage】 they cause. <u>I've been</u> there for about 15 years. **When I first started,** it took me a while to 【learn the ropes】, **especially** 【when it came to】 coordinating schedules with other departments. It can be quite tricky. **That said,** I'm keen to keep improving.
 
 **Q2. What do you like most about your job?**
-> What I like most about my job is that I can serve my local community. <u>I've lived</u> in the area for about 30 years ── I grew up there, **so** I know it really well. **That's why** it's so rewarding: I can 【make a real difference】 to the lives of people around me.
+> What I like most about my job is that I can serve my local community. <u>I've lived</u> in the area for about 30 years, **and having grown up there,** I know it really well. **That's why** it's so rewarding: I can 【make a real difference】 to the lives of people around me.
 
 **Q3. How often do you work?**
-> Full-time, Monday to Friday. **Although** it can get pretty hectic, I really enjoy what I do ── I'm 【in my element】 when I'm busy. **In fact,** I sometimes 【lose track of time】.
+> Full-time, Monday to Friday. **Although** it can get pretty hectic, I really enjoy what I do. <u>I've never minded</u> being busy ── **if anything,** I'm 【in my element】 when I'm busy. **In fact,** I sometimes 【lose track of time】.
 
 ---
 
@@ -287,6 +347,10 @@ Q3. How often do you work?
 良い語彙を使えているからこそ、**その前後の小さな部分**を整えるだけで、伝わり方がぐっと変わります。
 
 そして、Q1 のような「**何をしていますか？**」という質問は、**最初の一言で「何の仕事か」**を言いましょう。
+
+そして、意識ポイントについて。
+**②現在完了形**は、Q1 の `I have worked for about 15 years` と Q2 の `I have lived there for about 30 years` で、**`for ~` とセットの正しい形**で使えていました。Q3 は、同じことを繰り返すのではなく、**`I've never minded being busy`** のように別の内容で使ってみましょう。
+**③つなぎ語**は、Q2 の `What I like most about my job is that ~` が**お手本**です。今回は11文中8文が「I」で始まっていたので、**`When I first started,`**、**`That said,`**、**`That's why`**、**`In fact,`** のように、**前の文との関係**を表すつなぎ語で文を始めてみてください。
 
 新しい語彙は **`minimise the damage`** と **`be in my element`**。どちらもお仕事の話にぴったりなので、ぜひ使ってみてくださいね。
 
