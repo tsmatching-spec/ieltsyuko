@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>body{margin:0}[hidden]{display:none!important}</style>
+<title>Part 3で沈黙する人の考え方</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700&family=Noto+Sans+JP:wght@400;700&display=swap">
+<style>
+/* Layout: a narrow control column of numbered paste steps above a note-width article preview */
+:root {
+  --bg: #f6f7f5;
+  --surface: #ffffff;
+  --fg: #1d2420;
+  --muted: #5d6862;
+  --line: #dde2de;
+  --accent: #1f7a5c;
+  --accent-ink: #ffffff;
+  --soft: #e7f1ec;
+  --mark: #fff3c4;
+  --font-display: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  --font-body: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #141917; --surface: #1c2320; --fg: #e6ece8; --muted: #9aa8a0; --line: #2f3a35;
+    --accent: #5cc39b; --accent-ink: #0f1a15; --soft: #20332b; --mark: #4a4220; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #141917; --surface: #1c2320; --fg: #e6ece8; --muted: #9aa8a0; --line: #2f3a35;
+  --accent: #5cc39b; --accent-ink: #0f1a15; --soft: #20332b; --mark: #4a4220; color-scheme: dark;
+}
+body { background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 15px; line-height: 1.7; }
+.wrap { max-width: 720px; margin: 0 auto; padding-inline: 16px; padding-block: 28px 64px; display: flex; flex-direction: column; gap: 28px; }
+h1.page { font-family: var(--font-display); font-size: 1.5rem; line-height: 1.35; margin: 0; text-wrap: balance; }
+.lead { color: var(--muted); margin: 6px 0 0; }
+
+.steps { display: flex; flex-direction: column; gap: 14px; }
+.step { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.step-head { display: flex; align-items: baseline; gap: 10px; }
+.num { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font-weight: 700; font-size: 0.85rem; display: grid; place-items: center; transform: translateY(4px); }
+.step h2 { font-family: var(--font-display); font-size: 1.05rem; margin: 0; }
+.hint { color: var(--muted); font-size: 0.85rem; margin: 0; }
+
+label { font-size: 0.82rem; color: var(--muted); display: block; margin-bottom: 4px; }
+input[type=url] { width: 100%; box-sizing: border-box; font: inherit; padding: 9px 11px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--fg); }
+input[type=url]:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.row .text { flex: 1 1 260px; min-width: 0; }
+button { font: inherit; font-weight: 700; font-size: 0.88rem; border-radius: 8px; padding: 8px 14px; cursor: pointer; border: 1px solid var(--accent); background: var(--surface); color: var(--accent); white-space: nowrap; }
+button.primary { background: var(--accent); color: var(--accent-ink); padding: 11px 18px; font-size: 0.95rem; }
+button:hover { filter: brightness(1.05); }
+button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+button.done { background: var(--soft); color: var(--accent); border-color: var(--soft); }
+.title-opt { padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; }
+.tags { font-size: 0.9rem; word-break: break-all; }
+.status { font-size: 0.85rem; color: var(--accent); min-height: 1.2em; margin: 0; }
+
+.preview-label { font-size: 0.78rem; letter-spacing: 0.08em; color: var(--muted); margin: 0 0 -16px; }
+article { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 28px 22px; font-size: 16px; line-height: 1.95; min-width: 0; overflow-wrap: anywhere; }
+article > :first-child { margin-top: 0; }
+article h2 { font-family: var(--font-display); font-size: 1.35rem; line-height: 1.5; margin: 2.2em 0 0.8em; text-wrap: balance; }
+article h3 { font-family: var(--font-display); font-size: 1.1rem; line-height: 1.5; margin: 1.8em 0 0.6em; }
+article p { margin: 0 0 1.1em; }
+article ul, article ol { margin: 0 0 1.1em; padding-left: 1.4em; }
+article li { margin-bottom: 0.3em; }
+article .ph { background: var(--mark); padding: 0 4px; border-radius: 3px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <style>
+    article blockquote { margin: 0 0 1.1em; padding: 12px 16px; border-left: 3px solid var(--line); background: var(--bg); border-radius: 0 6px 6px 0; }
+    article blockquote p { margin: 0 0 0.5em; }
+    article blockquote p:last-child { margin-bottom: 0; }
+  </style>
+  <header>
+    <h1 class="page">Part 3で沈黙する人の考え方｜note貼り付け用</h1>
+    <p class="lead">上から順にコピーして、noteの編集画面に貼り付けてください。見出し・太字・箇条書き・引用はそのまま反映されます。</p>
+  </header>
+
+  <section class="steps">
+    <div class="step">
+      <div class="step-head"><span class="num">1</span><h2>URLを入れる</h2></div>
+      <p class="hint">入れたURLは下の本文に自動で差し込まれます。</p>
+      <div>
+        <label for="yt">YouTube動画のURL</label>
+        <input type="url" id="yt" placeholder="https://youtu.be/...">
+      </div>
+      <div>
+        <label for="course">無料動画講座の登録ページのURL</label>
+        <input type="url" id="course" placeholder="https://...">
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-head"><span class="num">2</span><h2>タイトルを選んでコピー</h2></div>
+      <p class="hint">noteの「記事タイトル」欄に貼り付けます。</p>
+      <div class="row title-opt"><span class="text">IELTSスピーキングPart 3で黙ってしまう人の3つの共通点｜原因は英語力ではなく「考え方の順番」</span><button type="button" data-copy-text>コピー</button></div>
+      <div class="row title-opt"><span class="text">Part 3で必要なのは「政治家みたいな強い意見」じゃない｜沈黙をなくす4つの型</span><button type="button" data-copy-text>コピー</button></div>
+      <div class="row title-opt"><span class="text">【IELTSスピーキング】Part 3で頭が真っ白になる人へ。結論・理由・例・まとめで黙らなくなる練習法</span><button type="button" data-copy-text>コピー</button></div>
+    </div>
+
+    <div class="step">
+      <div class="step-head"><span class="num">3</span><h2>本文をコピー</h2></div>
+      <p class="hint">noteの本文欄に貼り付けたら、次の2つだけ確認してください。<br>・YouTubeのURLが埋め込みにならない場合は、URLの行を一度消して、空の行にURLだけを貼り直す<br>・「はじめに」の上で「＋」→「目次」を選ぶと目次が入ります</p>
+      <div class="row"><button type="button" class="primary" id="copyBody">本文をまとめてコピー</button></div>
+      <p class="status" id="bodyStatus" role="status"></p>
+    </div>
+
+    <div class="step">
+      <div class="step-head"><span class="num">4</span><h2>ハッシュタグをコピー</h2></div>
+      <p class="hint">公開設定の「ハッシュタグ」欄に貼り付けます。</p>
+      <div class="row"><span class="text tags">#IELTS #IELTSスピーキング #IELTS対策 #英語学習 #スピーキング #英会話 #勉強法 #イギリス留学</span><button type="button" data-copy-text>コピー</button></div>
+    </div>
+  </section>
+
+  <p class="preview-label">本文プレビュー</p>
+  <article id="body">
+    <p>こんにちは、IELTSコーチの西野ゆうこです。</p>
+    <p>スピーキングのPart 3になると、急に黙ってしまう。</p>
+    <p>Part 1はまだ答えられるし、Part 2は準備時間があるから話せる。でも、Part 3に入った瞬間、なんだか自信がなくなって、流暢さが落ちてしまう…。</p>
+    <p>そんな経験はありませんか？</p>
+    <p>そういうとき、多くの方がこう考えます。</p>
+    <p>「やっぱり英語力が足りないから答えられないんだ」<br>「もっと難しい単語を覚えれば、Part 3も答えられるはず」<br>「もっと英語で瞬発的に考えられるようにならないと」</p>
+    <p>でも、最初に結論をお伝えします。</p>
+    <p><strong>Part 3で黙ってしまう原因は、英語力そのものではなく、「考え方の組み立て方」にあることがほとんどです。</strong></p>
+    <p>このnoteでは、なぜPart 3で黙ってしまうのか、どう考えれば黙らずに答えられるのか、そして実際の問題でどう組み立てるのかを、順番に整理していきます。</p>
+    <p>動画で見たい方はこちらからご視聴ください👇</p>
+    <p data-slot="yt"><span class="ph">【YouTubeのURLをここに貼る】</span></p>
+
+    <h2>はじめに</h2>
+    <p>もちろん、英語力がゼロでもいい、というわけではありません。</p>
+    <p>でも実際には、<strong>「英語が出てこない」より前に、「何を言うか」が決まっていない</strong>ことがとても多いんです。</p>
+    <p>Part 3が苦手、質問を聞いたときに頭が真っ白になる、そもそも言いたいことがない。そう感じている方に、ぜひ読んでいただきたい内容です。</p>
+
+    <h2>Part 3で黙ってしまうとき、何が起きているのか</h2>
+    <p>Part 3は、Part 1に比べて身近な話題よりも<strong>社会的なテーマ</strong>が多く、抽象的な言葉で質問されることがよくあります。しかも、Part 2のように準備時間はありません。</p>
+    <p>例えば、こんな質問をされたとします。</p>
+    <blockquote><p><strong>Why do some people prefer to live in big cities?</strong></p></blockquote>
+    <p>この質問を聞いた瞬間に、固まってしまう人がいます。</p>
+    <p>でも、本当に質問の意味が分かっていないのでしょうか？</p>
+    <p>実は多くの場合、そうではありません。<em>big cities</em> も分かるし、<em>prefer</em> の意味も分かる。質問の意味は分かっているんです。</p>
+    <p>それでも固まってしまうのは、<strong>答えの中身が決まっていないから</strong>です。つまり、英語にできないより先に、<strong>何を言うかが決まっていない</strong>んです。</p>
+    <p>ここを見落とすと、対策がずれてしまいます。「もっと単語を覚えよう」「もっと英語で考えよう」という意識も大切ですが、沈黙の原因が<strong>考えの整理不足</strong>なら、そこを直さない限り、沈黙はいつまでも繰り返されます。</p>
+
+    <h2>Part 3で沈黙してしまう人の、3つの共通した考え方</h2>
+    <p>Part 3で黙ってしまう人には、共通した考え方があります。ここでは3つに絞ってお話しします。</p>
+
+    <h3>① 最初から「正解」を言おうとしている</h3>
+    <p>まず前提として、<strong>答えが正しいかどうかは、評価基準に含まれていません</strong>。</p>
+    <p>それなのに、Part 3の質問を聞くと、「的確なことを言わないと」「知識があるように話さないと」「賢そうに話さなきゃ」というプレッシャーがかかる人が多いんです。</p>
+    <p><strong>このストレスが、あなたの瞬発力を止めてしまっています。</strong></p>
+    <p>例えば、こんな質問。</p>
+    <blockquote><p><strong>How has technology changed the way people communicate?</strong></p></blockquote>
+    <p>具体的な事例を思い浮かべてから話さなきゃ、と考える必要はありません。まずは<strong>シンプルに、質問に答えましょう</strong>。</p>
+    <blockquote><p>I think technology has made communication much faster and more convenient.</p></blockquote>
+    <p>シンプルでいいので、まず質問への答えを言う。<strong>立場を置いて、そこから広げていけばいい</strong>んです。</p>
+
+    <h3>② 話を大きくしすぎている</h3>
+    <p>質問を聞いた瞬間に、「社会全体では」「現代人は」「世界的に見ると」と、最初から大きな視点で考えようとする人がいます。</p>
+    <p>それで答えられればいいのですが、自分が経験したことのない話を、いきなり社会全体で考えるのは難しいですよね。考える負荷が一気に重くなってしまいます。</p>
+    <p>例えば先ほどの <strong>Why do some people prefer to live in big cities?</strong> に、「都市化の流れが…」「資本主義の構造が…」と話し始めるのが難しければ、<strong>もっと小さいところから</strong>でいいんです。</p>
+    <blockquote><p>I think many people prefer big cities because there are more job opportunities and public services.</p></blockquote>
+    <p>これで十分スタートできます。そこから、例えば日本なら「東京には特定の分野の仕事が集まりやすい」「人口が集中しているぶん交通が発達している」「公共サービスの質も高い」といった話に広げていけますよね。</p>
+    <p>深い話を最初からしようとすると、逆に何も言えなくなります。<strong>小さいところから話を始めてください。</strong></p>
+
+    <h3>③ 「強い意見」が必要だと思いすぎている</h3>
+    <p>Part 3が苦手な方の中には、「そもそも、その質問に強い意見がない」という方もいます。</p>
+    <p>でも、<strong>強い意見がなくても、答えることはできます</strong>。</p>
+    <p><strong>Part 3で必要なのは、政治家みたいな強い意見ではありません。</strong>必要なのは、その場で自分の考えを一旦はっきりさせることです。</p>
+    <blockquote><p><strong>Do you think children should use smartphones at school?</strong></p></blockquote>
+    <p>この質問に、絶対に「Yes」と言わなければいけないわけでも、「No」でなければいけないわけでもありません。どちらとも言えないなら、正直にそう伝えればいいんです。</p>
+    <blockquote><p>I think they can be useful in some situations, but they should be used in a limited way.</p></blockquote>
+    <p>これで十分です。大事なのは、白黒はっきりした考えを言うことではなく、<strong>自分の考えを一旦置くこと</strong>。</p>
+    <p>強い信念がないから沈黙するのではありません。<strong>その場で「仮の立場」を置けないから、沈黙してしまう</strong>んです。</p>
+
+    <h2>黙らずに答えるための「考えの型」</h2>
+    <p>では、どう考えればいいのでしょうか。</p>
+    <p>結論から言うと、<strong>Part 3は毎回ゼロから考えない</strong>ことをおすすめします。特に練習では、考えの型に沿って答える練習をしましょう。</p>
+    <p>おすすめしたいのは、この4つの流れです。</p>
+    <ol>
+      <li><strong>結論</strong>：質問への答え（自分の立場）</li>
+      <li><strong>理由</strong>：なぜそう考えるのか</li>
+      <li><strong>例</strong>：具体的な場面や例</li>
+      <li><strong>まとめ</strong>：最後にもう一度、結論を短く言う</li>
+    </ol>
+
+    <h3>例1：Why do some people prefer to live in big cities?</h3>
+    <blockquote>
+      <p>I think many people prefer big cities because life is more convenient there.（結論）</p>
+      <p>That's mainly because there are usually more jobs, better transport and easier access to services.（理由）</p>
+      <p>For instance, people can commute more easily and find hospitals, schools and shops nearby.（例）</p>
+      <p>So overall, cities often offer a more practical lifestyle.（まとめ）</p>
+    </blockquote>
+    <p>難しい単語は使っていませんよね。でも、答えとしてはきちんと成り立っています。</p>
+    <p>Part 3で必要なのは、高度な英語よりも、<strong>筋道のある考え方で意見を伝えること</strong>です。そうすれば、課題への回答がきちんとでき、まとまりのある意見になります。さらに、1つのことを深掘りしていくので、<strong>語彙のレベルも少しずつ上がっていく仕組み</strong>が作れるんです。</p>
+
+    <h3>例2：How has technology changed the way people communicate?</h3>
+    <blockquote>
+      <p>I think technology has made communication much faster and easier.（結論）</p>
+      <p>People can now contact each other instantly through messaging apps and video calls.（理由）</p>
+      <p>For example, even family members living in different countries can talk every day.（例）</p>
+      <p>So I'd say technology has made communication more convenient and more frequent.（まとめ）</p>
+    </blockquote>
+    <p>これで十分ですよね。</p>
+    <p>Part 3で黙ってしまう人は、この4つを頭の中で作らずに、いきなり英語で話そうとしてしまいます。でも、<strong>順番は逆</strong>です。練習のときから考えの骨組みに沿って話す練習をすることで、本番の沈黙が減っていきます。</p>
+
+    <h2>よくある「崩れ方」と、型で考えた答え</h2>
+    <p>ここからは、実際によくある崩れ方を見ていきましょう。</p>
+
+    <h3>Do you think children should use smartphones at school?</h3>
+    <p><strong>❌ 沈黙してしまう答え</strong></p>
+    <blockquote><p>Um, it depends because, um, uh, smartphones are useful, but also…</p></blockquote>
+    <p>ここでは、<strong>立場が決まっていない</strong>うえに、何を理由に話すかも決まっていません。例もなく、話の広がりもありません。つまり、<strong>英語より前に、考えがない状態</strong>です。</p>
+    <p><strong>⭕ 型で考えた答え</strong></p>
+    <blockquote>
+      <p>I think smartphones can be useful at school, but only in a limited way. They can help students look up information quickly or use learning apps. For example, in some classes, students might use their phones to do research or check vocabulary. So I think they can be helpful, but schools still need clear rules.</p>
+    </blockquote>
+    <p>難しいことは1つも言っていませんよね。でも、止まらずに話せています。</p>
+
+    <h3>Why do some people prefer to live in big cities?</h3>
+    <p><strong>❌ 沈黙してしまう答え</strong></p>
+    <blockquote><p>Because many people, um, cities, more opportunities…</p></blockquote>
+    <p><strong>⭕ 型で考えた答え</strong></p>
+    <blockquote>
+      <p>I think many people prefer big cities because there are more opportunities there. For example, they may be able to find better jobs, use public transport more easily and enjoy more entertainment options. So for many people, city life feels more convenient and exciting.</p>
+    </blockquote>
+    <p>この答えは、特別に鋭いことを言っているわけではありません。<strong>でも、止まらない。ここが重要なんです。</strong></p>
+
+    <h3>How has technology changed the way people communicate?</h3>
+    <p>この質問で沈黙してしまう人は、<strong>質問を難しく捉えすぎている</strong>ことが多いです。型に当てはめると、こうなります。</p>
+    <blockquote>
+      <p>I think technology has changed communication by making it faster and more convenient. People can now send messages instantly or talk face-to-face through video calls. For example, many people keep in touch with friends and family every day, even if they live far away. So overall, technology has made communication easier.</p>
+    </blockquote>
+    <p>Part 3で強いのは、賢そうに見せたり、知識をアピールしたりする人ではありません。<strong>考えを順番に、論理的な流れで出せる人</strong>なんです。</p>
+
+    <h2>黙らなくなるための練習法</h2>
+
+    <h3>ステップ1：日本語で4点だけ決める</h3>
+    <p>Part 3の問題を1つ選んだら、<strong>日本語で4点だけ</strong>決めてください。</p>
+    <p>例えば <strong>Why do some people prefer to live in big cities?</strong> なら、</p>
+    <ul>
+      <li><strong>結論</strong>：便利だから</li>
+      <li><strong>理由</strong>：仕事・交通・サービスが多い</li>
+      <li><strong>例</strong>：病院や駅やお店が近い</li>
+      <li><strong>まとめ</strong>：だから住みやすい</li>
+    </ul>
+    <p>まずは、これでOKです。</p>
+
+    <h3>ステップ2：同じ問題を2回に分けて話す</h3>
+    <ol>
+      <li><strong>1回目</strong>：決めた内容で話して、録音する（話の構成＝考えの型に集中する）</li>
+      <li><strong>確認</strong>：録音を聞いて、人に伝わりやすい構成になっているかを確認する。英語で言えなかった言葉は調べて、メモに足す</li>
+      <li><strong>2回目</strong>：そのメモを見ながら、もう一度話して録音する</li>
+    </ol>
+    <p>2回に分けるのは、<strong>「考えの沈黙」と「言葉選びの沈黙」を分けるため</strong>です。1回目は構成に集中するので、そこで沈黙が起きたら、それは内容ではなく言葉選びが原因です。出てこなかった単語を調べてメモに足すことで、2つの沈黙を切り分けられます。</p>
+
+    <h3>ステップ3：どこで詰まったかを分析する</h3>
+    <p>2回目の録音を聞いて、それでも沈黙があれば、<strong>何で詰まったのか</strong>をはっきりさせます。</p>
+    <ul>
+      <li>立場（結論）があいまいになった</li>
+      <li>理由を話すときに迷った</li>
+      <li>まとめまで、どうたどり着けばいいか分からなかった</li>
+    </ul>
+    <p><strong>「英語が出てこなかった」で終わらせないこと</strong>がポイントです。どこで止まったかが分かると、次の練習が変わっていきます。</p>
+    <p>スピーキングで6.5以上が安定する人は、Part 3の論理展開が安定していて、語彙のアピールもできている状態です。Part 3で伸びていく人は、ただ回答の練習をしている人ではなく、<strong>どこで考えが止まったかを冷静に分析できる人</strong>なんです。</p>
+
+    <h2>おわりに｜沈黙の原因は、英語力ではなく「考えの順番」</h2>
+    <p>このnoteで一番お伝えしたかったのは、<strong>Part 3で沈黙してしまう原因は、英語力そのものではなく、考え方の組み立て方にある</strong>ということです。</p>
+    <p>もちろん、語彙や文法も大事です。でもそれより前に、次の3つがあると、考えが止まって沈黙が起きてしまいます。</p>
+    <ul>
+      <li>最初から正解を言おうとしている</li>
+      <li>話を大きくしすぎている</li>
+      <li>強い意見が必要だと思いすぎている</li>
+    </ul>
+    <p>だから、まずは自分の英語力を責めないでください。<strong>結論 → 理由 → 例 → まとめ</strong>の流れで考えを展開する癖をつけてみましょう。</p>
+    <p>練習には、今回使った3問で十分です。</p>
+    <ul>
+      <li>Do you think children should use smartphones at school?</li>
+      <li>Why do some people prefer to live in big cities?</li>
+      <li>How has technology changed the way people communicate?</li>
+    </ul>
+    <p>日本語で骨組みを作って、録音して確認する。言えなかった表現は調べてメモに足し、もう一度話して録音し、振り返る。どこで詰まったのか、なぜ沈黙が起きたのかを分析していくことで、Part 3の評価はみるみる変わっていきます。</p>
+    <p><strong>Part 3で沈黙してしまう人は、英語力がないのではなく、考えの順番がないことがほとんどです。</strong>ここが整うと、英語も表現しやすくなっていきます。</p>
+    <p>このnoteが、Part 3に苦手意識があるあなたの助けになれば、こんなに嬉しいことはありません。</p>
+
+    <h2>IELTSの学習に関する無料動画講座について</h2>
+    <p>これから海外留学や海外移住を目指す方、特にIELTSのスコアがまだ目標に届いていない方に向けて、スピーキングを含めた4技能別の学習ステップをまとめた無料の動画講座をお配りしています。</p>
+    <p>メールアドレスをご登録いただくことで受け取れますので、ぜひご活用ください。</p>
+    <p data-slot="course"><span class="ph">【無料動画講座の登録ページのURLをここに貼る】</span></p>
+    <p>それでは、また次の記事でお会いしましょう！</p>
+  </article>
+</div>
+
+<script>
+(function () {
+  var slots = {
+    yt: { input: document.getElementById('yt'), el: document.querySelector('[data-slot="yt"]'), ph: '【YouTubeのURLをここに貼る】' },
+    course: { input: document.getElementById('course'), el: document.querySelector('[data-slot="course"]'), ph: '【無料動画講座の登録ページのURLをここに貼る】' }
+  };
+  function render(key) {
+    var s = slots[key], v = s.input.value.trim();
+    s.el.textContent = '';
+    if (v) {
+      var a = document.createElement('a'); a.href = v; a.textContent = v; a.target = '_blank'; a.rel = 'noopener';
+      s.el.appendChild(a);
+    } else {
+      var sp = document.createElement('span'); sp.className = 'ph'; sp.textContent = s.ph; s.el.appendChild(sp);
+    }
+  }
+  Object.keys(slots).forEach(function (k) {
+    try { var saved = localStorage.getItem('note-url-' + k); if (saved) slots[k].input.value = saved; } catch (e) {}
+    render(k);
+    slots[k].input.addEventListener('input', function () {
+      try { localStorage.setItem('note-url-' + k, slots[k].input.value); } catch (e) {}
+      render(k);
+    });
+  });
+
+  function flash(btn, label) {
+    var orig = btn.dataset.orig || btn.textContent; btn.dataset.orig = orig;
+    btn.textContent = label; btn.classList.add('done');
+    setTimeout(function () { btn.textContent = orig; btn.classList.remove('done'); }, 1800);
+  }
+  function selectNode(node) {
+    var r = document.createRange(); r.selectNodeContents(node);
+    var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r);
+  }
+
+  document.querySelectorAll('[data-copy-text]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var src = btn.parentElement.querySelector('.text');
+      var text = src.textContent.trim();
+      var p = navigator.clipboard && navigator.clipboard.writeText ? navigator.clipboard.writeText(text) : Promise.reject();
+      p.then(function () { flash(btn, 'コピーしました'); }, function () {
+        selectNode(src);
+        var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+        flash(btn, ok ? 'コピーしました' : '選択しました。コピーしてください');
+      });
+    });
+  });
+
+  // Clean HTML for note: only headings, paragraphs, lists, bold, links and line breaks
+  function cleanHTML() {
+    var clone = document.getElementById('body').cloneNode(true);
+    clone.querySelectorAll('.ph').forEach(function (el) { el.replaceWith(document.createTextNode(el.textContent)); });
+    clone.querySelectorAll('[data-slot]').forEach(function (el) { el.removeAttribute('data-slot'); });
+    clone.querySelectorAll('a').forEach(function (a) { a.removeAttribute('target'); a.removeAttribute('rel'); });
+    return clone.innerHTML.replace(/\n\s*/g, '');
+  }
+  function plainText() {
+    var out = [];
+    document.getElementById('body').querySelectorAll('h2,h3,p,li').forEach(function (el) {
+      var t = el.innerText.trim();
+      if (el.tagName === 'LI') t = '・' + t;
+      out.push(t);
+    });
+    return out.join('\n\n');
+  }
+
+  var bodyBtn = document.getElementById('copyBody');
+  var status = document.getElementById('bodyStatus');
+  bodyBtn.addEventListener('click', function () {
+    var html = cleanHTML(), text = plainText();
+    var done = function () { flash(bodyBtn, 'コピーしました'); status.textContent = 'noteの本文欄をクリックして貼り付けてください。'; };
+    var fallback = function () {
+      selectNode(document.getElementById('body'));
+      var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+      if (ok) { done(); window.getSelection().removeAllRanges(); }
+      else { status.textContent = '自動コピーできなかったので本文を選択しました。そのままコピー（長押し→コピー）してください。'; }
+    };
+    try {
+      if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write) {
+        var item = new ClipboardItem({
+          'text/html': new Blob([html], { type: 'text/html' }),
+          'text/plain': new Blob([text], { type: 'text/plain' })
+        });
+        navigator.clipboard.write([item]).then(done, fallback);
+      } else { fallback(); }
+    } catch (e) { fallback(); }
+  });
+})();
+</script>
